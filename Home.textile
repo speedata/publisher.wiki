@@ -1,0 +1,7 @@
+
+h2. Todo
+
+* Translate all German code / comments / messages ... into english (and back for the messages)
+* Correct english spelling
+* Create a schema for other languages esp. English
+* Transfer the examples using the new English schema
