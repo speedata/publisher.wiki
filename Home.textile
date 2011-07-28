@@ -1,11 +1,37 @@
+h2. How can I participate?
+
+See the next section (Todo) and perhaps you can find an item where you want to help out? "Just contact me via email":mailto:gundlach@speedata.de.
+
 h2. Todo
 
-* Translate all German code / comments / messages ... into english (and back for the messages)
-* Correct english spelling
-* Create a schema for other languages esp. English
-* Transfer the examples using the new English schema
+h3. Software should become more accessible:
+
+* Make the documentation better ("What steps are needed to get the publisher running"), we can use this wiki here.
+* Prepare binaries
+* Create packages for the various distributions/platforms (debian, redhat, windows, mac, ...)
+* Spread the word. The biggest current problem is that only few people know about this great piece of software, so use twitter, google+ or whatever to promote it.
+
+h3. Documentation
+
+* Tell me what I can find where in the source code
+* Manual and Schema in English (needs changes in the source code)
+* First steps, second steps, usage examples
+* How can I participate?
+* Articles in magazines (German: Linux-Magazin, Freies Magazin, DTK, Publishing Praxis,... Englisch: MAPS, Tugboat,...)
+* Wikipedia article
+* Fill this wiki
+
+h3. Code
+
+* Tests (I have some, need to add them to the code)
+* Translate the code into Englisch
+* Bug reporting ("use the tracker here on github":https://github.com/speedata/publisher/issues)
+* Code enhancements and further development, of course
 
 
 h2. How to?
 
-* Build the documentation? Run @mkdoc@ and view the documentation with @sprun --doc@
+h3. Build the documentation?
+
+* You need ruby, rubygems and the RedCloth gem. Then you can run @sdcontrol -m@ and view the documentation with @sprun --doc@.
+* @gem install RedCloth@ - if this fails (on some Linux distributions) see "this comment on github":https://github.com/jgarber/redcloth/pull/8#issuecomment-1459306
