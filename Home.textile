@@ -17,14 +17,14 @@ h3. Documentation
 * Manual and Schema in English (needs changes in the source code)
 * First steps, second steps, usage examples
 * How can I participate?
-* Articles in magazines (German: Linux-Magazin, Freies Magazin, DTK, Publishing Praxis,... Englisch: MAPS, Tugboat,...)
+* Articles in magazines (German: Linux-Magazin, Freies Magazin, DTK, Publishing Praxis,... English: MAPS, Tugboat,...)
 * Wikipedia article
 * Fill this wiki
 
 h3. Code
 
 * Tests (I have some, need to add them to the code)
-* Translate the code into Englisch
+* Translate the code into English
 * Bug reporting ("use the tracker here on github":https://github.com/speedata/publisher/issues)
 * Code enhancements and further development, of course
 
