@@ -1,3 +1,5 @@
+"Installation instructions for Mac OS X 10.7":installation-mac
+
 h2. How can I participate?
 
 See the next section (Todo) and perhaps you can find an item where you want to help out? "Just contact me via email":mailto:gundlach@speedata.de.
