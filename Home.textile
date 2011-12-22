@@ -1,34 +1,9 @@
-[[Installation instructions for Mac OS X 10.7|Installation-on-Mac-OS-X-10.7-(intel,64-bit)]]
 
-h2. How can I participate?
+* [[Installation instructions for Mac OS X 10.7|Installation-on-Mac-OS-X-10.7-(intel,64-bit)]]
+* The todo list is on "Trello.com":https://trello.com/board/spedata-publisher/4edd09130cc428fea30d0122
+* Bug reports / feature requests either on the "bug tracker here on github":https://github.com/speedata/publisher/issues or "send me an email":mailto:gundlach@speedata.de?subject=speedata%20Publisher
+* Support via email or "twitter":https://twitter.com/#!/speedata
 
-See the next section (Todo) and perhaps you can find an item where you want to help out? "Just contact me via email":mailto:gundlach@speedata.de.
-
-h2. Todo
-
-h3. Software should become more accessible:
-
-* Make the documentation better ("What steps are needed to get the publisher running"), we can use this wiki here.
-* Prepare binaries
-* Create packages for the various distributions/platforms (debian, redhat, windows, mac, ...)
-* Spread the word. The biggest current problem is that only few people know about this great piece of software, so use twitter, google+ or whatever to promote it.
-
-h3. Documentation
-
-* Tell me what I can find where in the source code
-* Manual and Schema in English (needs changes in the source code)
-* First steps, second steps, usage examples
-* How can I participate?
-* Articles in magazines (German: Linux-Magazin, Freies Magazin, DTK, Publishing Praxis,... English: MAPS, Tugboat,...)
-* Wikipedia article
-* Fill this wiki
-
-h3. Code
-
-* Tests (I have some, need to add them to the code)
-* Translate the code into English
-* Bug reporting ("use the tracker here on github":https://github.com/speedata/publisher/issues)
-* Code enhancements and further development, of course
 
 
 h2. How to?
