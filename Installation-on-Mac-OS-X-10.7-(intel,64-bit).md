@@ -7,7 +7,7 @@ Clone the project first:
 Put the required binary into the `bin/` directory. Two choices: either download the binary from this server or build your own. The first choice is taken here:
 
 1. `cd publisher/bin`
-1. `curl -LO https://github.com/downloads/speedata/publisher/sdluatex`
+1. `curl -L -o sdluatex https://github.com/downloads/speedata/publisher/sdluatex-mac-x86_64`
 1. `chmod +x sdluatex`
 
 Run the “Hello world” example:
