@@ -1,4 +1,5 @@
 
+* [[A package for Ubuntu 11.10 (i386/amd64)|Linux Packages]]
 * [[Installation instructions for Mac OS X 10.7|Installation-on-Mac-OS-X-10.7-(intel,64-bit)]]
 * The todo list is on "Trello.com":https://trello.com/board/spedata-publisher/4edd09130cc428fea30d0122
 * Bug reports / feature requests either on the "bug tracker here on github":https://github.com/speedata/publisher/issues or "send me an email":mailto:gundlach@speedata.de?subject=speedata%20Publisher
