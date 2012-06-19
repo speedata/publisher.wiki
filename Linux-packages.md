@@ -1,4 +1,4 @@
-The following instructions are valid for **Ubuntu 11.10** and **12.04**. 
+The following instructions are valid for **Ubuntu **12.04**. I am not sure if it installs under 11.10 because there is a dependency on nodejs.
 
 Add the following file to `/etc/apt/sources.list.d/speedata.list`:
 
