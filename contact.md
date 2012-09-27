@@ -1,1 +1,5 @@
-You can contact us via mail: [info@speedata.de](info@speedata.de)
+## How to get in contact with us
+
+* Email: [info@speedata.de](mailto:info@speedata.de?subject=speedata%20Publisher)
+* Twitter: https://twitter.com/#!/speedata
+* Phone: +49 30 57705055
