@@ -1,11 +1,18 @@
 * [[Installation instructions]] for Linux, Mac and Windows
-* The todo list is on "Trello.com":https://trello.com/board/spedata-publisher/4edd09130cc428fea30d0122
-* Bug reports / feature requests either on the "bug tracker here on github":https://github.com/speedata/publisher/issues or "send me an email":mailto:gundlach@speedata.de?subject=speedata%20Publisher
-* Support via email or "twitter":https://twitter.com/#!/speedata
-
-
 
 h2. How to?
+
+h3. Get support?
+* Drop us an [[email|contact]] or a message on [[twitter|contact]]
+
+h3. Report a bug?
+
+* Please use the "bug tracker here on github":https://github.com/speedata/publisher/issues or [[send me an email|contact]]
+
+h3. Get involved?
+
+* That's cool! Just drop me a note. The todo list is on "Trello.com":https://trello.com/board/spedata-publisher/4edd09130cc428fea30d0122
+
 
 h3. Build the documentation?
 * This applies only when using the git distribution, not when using the full installation.
