@@ -16,5 +16,4 @@ h3. Get involved?
 
 h3. Build the documentation?
 * This applies only when using the git distribution, not when using the full installation.
-* You need ruby, rubygems and the RedCloth gem. Then you can run @sdcontrol -m@ and view the documentation with @sp doc@.
-* @gem install RedCloth@ - if this fails (on some Linux distributions) see "this comment on github":https://github.com/jgarber/redcloth/pull/8#issuecomment-1459306
+* You need "jekyll":https://github.com/mojombo/jekyll, "rake":http://rake.rubyforge.org/ and "pygments":http://pygments.org/. Then you can run @rake doc@ and view the documentation with @sp doc@.
