@@ -17,4 +17,4 @@ h3. Get involved?
 
 h3. Build the documentation?
 * This applies only when using the git distribution, not when using the full installation.
-* You need "jekyll":https://github.com/mojombo/jekyll, "rake":http://rake.rubyforge.org/ and "pygments":http://pygments.org/. Then you can run @rake doc@ and view the documentation with @sp doc@.
+* You need "rake":http://rake.rubyforge.org/ and "a go installation":http://www.golang.org/. Then you can run @rake doc@ and view the documentation with @sp doc@.
