@@ -12,14 +12,14 @@ The next step is optional: add the `bin` subdirectory to the PATH environment va
 
 On Linux / Mac OS X:
 
-    $ cd speedata-publisher-linux-amd64-1.5.14-7b088d1/bin
+    $ cd speedata-publisher/bin
     $ export PATH=$PATH:$PWD
 
 (the `$` is the command prompt)
 
 On Windows systems:
 
-    C:\>cd speedata-publisher-windows-i386-1.5.14-7b088d1\bin
+    C:\>cd speedata-publisher\bin
     C:\>set PATH=%PATH%;%CD%
 
 (where `C:\>` is the command prompt)
@@ -38,7 +38,7 @@ On Mac OS X:
 
 Add a file in `/etc/paths.d` with one line (the path do the bin directory):
 
-    $ cd speedata-publisher-linux-amd64-1.5.14-7b088d1/bin
+    $ cd speedata-publisher/bin
     $ echo $PWD | sudo tee /etc/paths.d/speedata
 
 For a local installation see Linux
