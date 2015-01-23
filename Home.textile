@@ -12,7 +12,7 @@ h3. Report a bug?
 
 h3. Get involved?
 
-* That's cool! Just drop me a note. The todo list is on "Trello.com":https://trello.com/board/spedata-publisher/4edd09130cc428fea30d0122
+* That's cool! Just drop me a note. 
 
 
 h3. Build the documentation?
