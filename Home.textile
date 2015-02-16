@@ -1,5 +1,5 @@
 * [[Installation instructions]] for Linux, Mac and Windows
-* "There is a manual":http://publisherhandbuch.speedata.de/ in English and German! English version is still work in progress.
+* "There is a manual":https://speedata.github.io/publisher/manual/ in English and German.
 
 h2. How to?
 
