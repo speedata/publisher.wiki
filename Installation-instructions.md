@@ -1,12 +1,34 @@
 # How to install the speedata Publisher on your system
 
-If you use Ubuntu 12.04 (or a similar system), you can try out [[the deb-file we have prepared|Linux Packages]].
+There are three ways to install speedata Publisher:
 
-Otherwise: go to [our download page](http://download.speedata.de/publisher/) and download the latest package for your operating system. You can unzip the file anywhere in the filesystem you want. You don't need root/administrator rights to use the publisher.
+1. **APT repository**: If you have root or sudo rights on Debian or Ubuntu GNU/Linux (or a similar system), you can install [[the .deb files we have prepared|Linux Packages]] from our APT repository.
 
-The next step is optional: add the `bin` subdirectory to the PATH environment variable.
+2. **Binary packages**: Go to [our download page](http://download.speedata.de/publisher/) and download the latest package for your operating system. You can unzip the file anywhere in the filesystem you want. You don't need root/administrator rights to use the Publisher this way.
 
-## Add `bin` directory to the PATH environment variable
+3. **Build from source**: For developers interested in contributing to speedata Publisher, the program and documentation can be built directly from source in the git repository, if you have Go version 1.5 or later installed. For example, on Debian or Ubuntu GNU/Linux:
+
+`sudo apt install build-essential git rake golang`
+
+`git clone https://github.com/speedata/publisher.git`
+
+`cd publisher`
+
+`rake build`
+
+`rake doc`
+
+The version of golang in Debian stable (jessie) is quite old, version 1.3.3. Version 1.6.2 can be installed with:
+
+`sudo apt install -t jessie-backports golang`
+
+as long as the jessie-backports repository is enabled in the `/etc/apt/sources.list` file.
+ 
+If you are building from source, you will also need to get a luatex binary from https://download.speedata.de/extra/ and copy it into the bin/ directory of the Publisher. 
+
+## Optional: Add `bin` directory to the PATH environment variable
+
+This step is required to run the `sp` program from paths other than the installation directory.
 
 Note: We have prepared installer files for windows, so you can skip this part if you use them.
 
