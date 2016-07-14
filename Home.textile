@@ -1,5 +1,7 @@
-* [[Installation instructions]] for Linux, Mac and Windows
-* "There is a manual":https://speedata.github.io/publisher/manual/ in English and German.
+speedata Publisher is an open source XML to PDF publishing tool which uses "LuaTeX":http://www.luatex.org/ for high quality, dynamic layout. 
+
+* [[Installation instructions]] for Linux, Mac OS X and Windows
+* There is a user manual available in both "English":https://speedata.github.io/publisher/manual/ and "German":https://speedata.github.io/publisher/manual/index-de.html.
 
 h2. How to?
 
@@ -13,7 +15,6 @@ h3. Report a bug?
 h3. Get involved?
 
 * That's cool! Just drop me a note. 
-
 
 h3. Build the documentation?
 * This applies only when using the git distribution, not when using the full installation.
