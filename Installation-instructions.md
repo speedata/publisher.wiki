@@ -4,27 +4,33 @@ There are three ways to install speedata Publisher:
 
 1. **APT repository**: If you have root or sudo rights on Debian or Ubuntu GNU/Linux (or a similar system), you can install [[the .deb files we have prepared|Linux Packages]] from our APT repository.
 
-2. **Binary packages**: Go to [our download page](http://download.speedata.de/publisher/) and download the latest package for your operating system. You can unzip the file anywhere in the filesystem you want. You don't need root/administrator rights to use the Publisher this way.
+2. **Binary packages**: Go to [our download page](https://download.speedata.de/publisher/) and download the latest package for your operating system. You can unzip the file anywhere in the filesystem you want. You don't need root/administrator rights to use the Publisher this way.
 
-3. **Build from source**: For developers interested in contributing to speedata Publisher, the program and documentation can be built directly from source in the git repository, if you have Go version 1.5 or later installed. For example, on Debian or Ubuntu GNU/Linux:
+3. **Build from source**: For developers interested in contributing to speedata Publisher, the program and documentation can be built directly from source in the git repository using [rake](https://github.com/ruby/rake), if you have the [Go language](https://golang.org/) version 1.5 or later installed. For example, on Debian or Ubuntu GNU/Linux, where Go is packaged as 'golang', you can use the commands:
 
-`sudo apt install build-essential git rake golang`
+```
+sudo apt install build-essential git rake golang
+git clone https://github.com/speedata/publisher.git
+cd publisher
+rake build
+rake doc
+```
 
-`git clone https://github.com/speedata/publisher.git`
-
-`cd publisher`
-
-`rake build`
-
-`rake doc`
-
-The version of golang in Debian stable (jessie) is quite old, version 1.3.3. Version 1.6.2 can be installed with:
-
-`sudo apt install -t jessie-backports golang`
-
-as long as the jessie-backports repository is enabled in the `/etc/apt/sources.list` file.
+(Please note that the version of golang in Debian stable (jessie), version 1.3.3, is not recommended for building speedata Publisher. The current golang version 1.6.2 can be installed on this distribution with:
+```
+sudo apt install -t jessie-backports golang
+```
+as long as the jessie-backports repository is enabled in the `/etc/apt/sources.list` file on your machine).
  
-If you are building from source, you will also need to get a luatex binary from https://download.speedata.de/extra/ and copy it into the bin/ directory of the Publisher. 
+If you are building speedata Publisher from source, you will also need to install LuaTeX manually. The recommended way is to download a binary from https://download.speedata.de/extra/ and copy it into the bin/ directory of the Publisher. For example, to download and install LuajitTeX 0.79.1 on a Linux amd64 system, you could use the commands:
+
+```
+wget https://download.speedata.de/extra/luatex_079-win-mac-linux.zip
+unzip luatex_079-win-mac-linux.zip
+cp luatex/linux/amd64/0_79_1/sdluatex bin
+```
+
+After installation, you can run `bin/sdluatex --version` to confirm the program version.
 
 ## Optional: Add `bin` directory to the PATH environment variable
 
