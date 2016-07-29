@@ -2,9 +2,9 @@ The following instructions are valid for **Ubuntu 12.04**. They might work for s
 
 Add the following file to `/etc/apt/sources.list.d/speedata.list`:
 
-    deb http://software.speedata.de/download/devel stable main
+    deb https://software.speedata.de/download/devel stable main
 
-(or `deb http://software.speedata.de/download/public stable main` for stable releases, but `.../devel` is recommended).
+(or `deb https://software.speedata.de/download/public stable main` for stable releases, but `.../devel` is recommended).
 
 Update your package list: 
 
