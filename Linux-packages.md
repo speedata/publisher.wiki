@@ -1,4 +1,4 @@
-The following instructions are valid for **Ubuntu 12.04**. They might work for similar systems as well. Reports are welcome.
+The following instructions are valid for **Ubuntu 16.04** and earlier. They might work for similar systems as well. Reports are welcome.
 
 Add the following file to `/etc/apt/sources.list.d/speedata.list`:
 
