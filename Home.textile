@@ -1,6 +1,6 @@
 speedata Publisher is an open source XML to PDF publishing tool which uses "LuaTeX":http://www.luatex.org/ for high quality, dynamic layout. 
 
-* [[Installation instructions]] for Linux, Mac OS X and Windows
+* "Installation instructions":https://speedata.github.io/publisher/manual/description-en/installation.html for Linux, Mac OS X and Windows
 * There is a user manual available in both "English":https://speedata.github.io/publisher/manual/ and "German":https://speedata.github.io/publisher/manual/index-de.html.
 
 h2. How to?
@@ -14,8 +14,5 @@ h3. Report a bug?
 
 h3. Get involved?
 
-* That's cool! Just drop me a note. 
+* That's cool! Just drop me a note and / or "follow the github procedure (fork, pull requests)":https://help.github.com/articles/using-pull-requests/.
 
-h3. Build the documentation?
-* This applies only when using the git distribution, not when using the full installation.
-* You need "rake":http://rake.rubyforge.org/ and "a go installation":http://www.golang.org/. Then you can run @rake doc@ and view the documentation with @sp doc@.
