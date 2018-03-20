@@ -1,7 +1,7 @@
 speedata Publisher is an open source XML to PDF publishing tool which uses "LuaTeX":http://www.luatex.org/ for high quality, dynamic layout. 
 
-* "Installation instructions":https://speedata.github.io/publisher/manual/description-en/installation.html for Linux, Mac OS X and Windows
-* There is a user manual available in both "English":https://speedata.github.io/publisher/manual/ and "German":https://speedata.github.io/publisher/manual/index-de.html.
+* "Installation instructions":https://doc.speedata.de/publisher/en/description-en/installation.html for Linux, Mac OS X and Windows
+* There is a user manual available in both "English":https://doc.speedata.de/publisher/en/ and "German":https://doc.speedata.de/publisher/de/ 
 
 h2. How to?
 
